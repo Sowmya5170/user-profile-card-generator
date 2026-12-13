@@ -119,3 +119,33 @@ Add the screenshots to this README if required by your course.
 - Do not upload your virtual environment folder (`venv`) to GitHub.
 - Do not upload passwords, access tokens, or other secrets.
 - This is a local Flask development server, suitable for learning and demonstration.
+
+##Project Screenshots
+
+1. Valid Submission
+
+The application successfully generates a profile card with valid user details.
+
+2. Invalid Submission
+
+The application displays an error message when an invalid image URL is entered.
+
+3. HTML Safety Test
+
+HTML entered in the bio field is displayed as plain text.
+
+##Project Features
+
+- Profile card generation
+- User input validation
+- Flask backend integration
+- Error handling
+- Safe text rendering
+
+##Technologies Used
+
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
